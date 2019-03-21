@@ -1,6 +1,6 @@
 # Database Schema
 
-### users
+## users
 
 column name	data type	details
 id	integer	not null, primary key
@@ -13,7 +13,7 @@ updated_at	datetime	not null
 index on username, unique: true
 index on session_token, unique: true
 
-### chirps
+## chirps
 
 column name	data type	details
 id	integer	not null, primary key
@@ -24,7 +24,7 @@ updated_at	datetime	not null
 author_id references users
 index on author_id
 
-### likes
+## likes
 
 column name	data type	details
 id	integer	not null, primary key
