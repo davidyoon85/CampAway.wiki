@@ -30,14 +30,15 @@ updated_at	| datetime  | not null
 * author_id references users
 * author_pic_id references users profile pictures
 
-## likes
+## spots
 
-column name	data type	details
-id	integer	not null, primary key
-user_id	integer	not null, indexed, foreign key
-chirp_id	integer	not null, indexed, foreign key
-created_at	datetime	not null
-updated_at	datetime	not null
+column name    | data type |	details
+---------------|-----------|--------------------------
+id	       | integer   | not null, primary key
+user_id	       | integer   | not null, indexed, foreign key
+chirp_id       | integer   | not null, indexed, foreign key
+created_at     | datetime  | not null
+updated_at     | datetime  | not null
 * user_id references users
 * chirp_id references chirps
 * index on [:chirp_id, :user_id], unique: true
