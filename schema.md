@@ -21,12 +21,14 @@
  column name	| data type | details
 ----------------|-----------|--------------------------
 id	        | integer   | not null, primary key
-body	        |string     | not null
+body	        | string    | not null
+recommend       | boolean   | 
 author_id       | integer   | not null, indexed, foreign key
+author_pic_id   | blob      | foreign key
 created_at	| datetime  | not null
 updated_at	| datetime  | not null
 * author_id references users
-* index on author_id
+* author_pic_id references users profile pictures
 
 ## likes
 
