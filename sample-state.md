@@ -1,47 +1,58 @@
-entities: {
-    chirps: {
+{
+  entities: {
+    spots: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
-        likerIds: [11, 25]
+        title: "Cabin in the Woods",
+        location: "New York",
+        hostID: 1,
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
-        likerIds: []
+        title: "Rustic Cabin",
+        location: "New Jersey",
+        hostID: 2,
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
-        likerIds: [25]
+        title: "Glamping!",
+        location: "Vermont",
+        hostID: 2,
       }
     },
-
-    users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",
-        authoredChirpIds: [1, 3],
-        likedChirpIds: [1],
+    reviews: {
+      1: {
+        id: 1,
+        body: "best, camping, ever!",
+        hostID: 1,
       },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        authoredChirpIds: [2],
-        likedChirpIds: [1, 3],
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+      2: {
+        id: 2,
+        body: "stream was too noisy!",
+        hostID: 2,
+      },
+    },
+    users: {
+      1: {
+        id: 1,
+        username: "smokey_bear",
+        authorIds: [1, 2],
+        imgUrl: "https://www.smokeybear.com/images/logo-smokey-social.png"
+      },
+      2: {
+        id: 2,
+        username: "yogi_bear",
+        authorIds: [3, 4],
+        imgUrl: "https://www.lazyriverny.com//wp-content/uploads/sites/8/2017/05/0-yogi-1.jpg"
       }
     }
   },
-
   ui: {
     loading: true/false
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    reviewForm: ["Review body cannot be blank"],
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 1 }
+}
