@@ -1,5 +1,7 @@
 {
+
   entities: {
+
     spots: {
       1: {
         id: 1,
@@ -20,6 +22,7 @@
         hostID: 2,
       }
     },
+
     reviews: {
       1: {
         id: 1,
@@ -32,6 +35,7 @@
         hostID: 2,
       },
     },
+
     users: {
       1: {
         id: 1,
@@ -47,12 +51,15 @@
       }
     }
   },
+
   ui: {
     loading: true/false
   },
+
   errors: {
     login: ["Incorrect username/password combination"],
     reviewForm: ["Review body cannot be blank"],
   },
+
   session: { currentUserId: 1 }
 }
