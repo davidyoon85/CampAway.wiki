@@ -1,3 +1,4 @@
+
 {
   entities: {
     chirps: {
@@ -20,6 +21,7 @@
         likerIds: [25]
       }
     },
+
     users: {
       11: {
         id: 11,
@@ -36,6 +38,7 @@
       }
     }
   },
+
   ui: {
     loading: true/false
   },
