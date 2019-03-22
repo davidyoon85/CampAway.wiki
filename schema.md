@@ -45,7 +45,6 @@ visitor_id     | integer   | indexed, foreign key
 essentials     | text      | 
 camp_area      | text      | 
 details        | text      | 
-available_date | hstore    | not_null
 activities     | text      | 
 terrain        | text      | 
 amenities      | text      | 
