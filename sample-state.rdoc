@@ -1,4 +1,5 @@
-{ entities: {
+{ 
+  entities: {
     spots: {
       1: {
         id: 1,
@@ -53,4 +54,5 @@
     login: ["Incorrect username/password combination"],
     reviewForm: ["Review body cannot be blank"],
   },
-  session: { currentUserId: 1 }}
+  session: { currentUserId: 1 }
+}
