@@ -1,7 +1,4 @@
-
-{
-
-  entities: {
+entities: {
     chirps: {
       1: {
         id: 1,
