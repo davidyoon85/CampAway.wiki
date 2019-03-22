@@ -26,7 +26,6 @@
         username: "blue_macaw",
         authoredChirpIds: [1, 3],
         likedChirpIds: [1],
-        
       },
       25: {
         id: 25,
