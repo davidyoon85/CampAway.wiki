@@ -23,7 +23,6 @@
 ----------------|-----------|--------------------------
 id	        | integer   | not null, primary key
 body	        | string    | not null
-recommend       | boolean   | 
 author_id       | integer   | not null, indexed, foreign key
 author_pic_id   | integer   | foreign key
 created_at	| datetime  | not null
@@ -43,12 +42,10 @@ price          | integer   | not null
 host_id        | integer   | not null, indexed, foreign key
 host_pic_id    | integer   | indexed, foreign key
 visitor_id     | integer   | indexed, foreign key
-rating         | integer   | 
 essentials     | text      | 
 camp_area      | text      | 
 details        | text      | 
 available_date | hstore    | not_null
-num_guests     | integer   | not null
 activities     | text      | 
 terrain        | text      | 
 amenities      | text      | 
