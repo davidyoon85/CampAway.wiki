@@ -1,4 +1,5 @@
- {
+ 
+{
   entities: {
     spots: {
       1: {
