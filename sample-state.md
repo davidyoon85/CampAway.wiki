@@ -1,3 +1,4 @@
+<pre>
 { 
   entities: {
     spots: {
@@ -56,3 +57,4 @@
   },
   session: { currentUserId: 1 }
 }
+</pre>
