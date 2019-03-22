@@ -36,6 +36,7 @@ entities: {
       }
     }
   },
+
   ui: {
     loading: true/false
   },
