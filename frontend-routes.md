@@ -10,9 +10,10 @@ Our components are organized as follows:
 
 The following routes, defined in App, will render components between NavBar and Footer.
 
-* splash
-* login
-* signup
-* listings
-* listings/:listingId
-* booking
+* /
+  * Splash
+* /login
+* /signup
+* /listings
+* /listings/:listingId
+* /booking
