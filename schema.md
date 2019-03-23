@@ -34,13 +34,17 @@ address        | string    | not null
 description    | text      | not null
 price          | integer   | not null
 host_id        | integer   | not null, indexed, foreign key
-visitor_id     | integer   | indexed, foreign key
-essentials     | text      | 
-camp_area      | text      | 
-details        | text      | 
-activities     | text      | 
-terrain        | text      | 
-amenities      | text      | 
+campfire       | integer   | indexed, foreign key
+toilet         | boolean   | 
+pets_allow     | boolean   | 
+kitchen        | boolean   | 
+table          | boolean   | 
+bins           | boolean   | 
+water          | boolean   | 
+shower         | boolean   | 
+wifi           | boolean   | 
+check_in       | string    | 
+check_out      | string    | 
 * host_id references users
 * visitor_id references users
 
