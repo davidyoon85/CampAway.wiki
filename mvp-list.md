@@ -10,7 +10,7 @@ CampAway, a HipCamp clone, is an online marketplace that helps people discover a
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in
 
-### 3. Spots (03/29/2019, 2 day)
+### 3. Spots (03/29/2019, 2 days)
 
 * Users can use Google Map API
 * Spots are displayed with a photo, title, location, overall review score, price and location on map
