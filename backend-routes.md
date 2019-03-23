@@ -6,26 +6,30 @@ GET / StaticPagesController#root
 
 ## API Endpoints
 
-## users
+### Users:
 
-GET /api/users - returns the user information of displayed chirps and for the User Search feature
 POST /api/users - sign up
 
-## session
+### Session:
 
-POST /api/session - log in
-DELETE /api/session - log out
+POST /api/session - login
+DELETE /api/session - logout
 
-## chirps
+### Listings:
 
-GET /api/chirps - returns relevant chirps (filtered by data/params)
-GET /api/chirps/:id - returns chirp
-POST /api/chirps - creates a chirp
-PATCH /api/chirps/:id - edit a chirp
-DELETE /api/chirps/:id - remove a chirp
+GET /api/listings - returns relevant listings
+GET /api/listings/:id - returns a listing
+POST /api/listings/:id/bookings - create a booking
+Bookings:
 
-## likes
+GET /api/bookings - returns user's bookings
+GET /api/bookings/:id - returns a booking
+DELETE /api/bookings/:id - remove a booking
+PATCH /api/bookings/:id - update a booking
 
-POST /api/chirps/:chirp_id/likes - like a chirp
-DELETE /api/chirps/:chirp_id/likes - unlike a chirp
-Note: likes does not include a GET route because we will have these routes render the api/chirps/show.json.jbuilder view. See Sample State.
+### Reviews:
+
+POST /api/review - creates a review
+GET /api/reviews/:reviewId - returns a review
+PATCH /api/reviews/:reviewId - edit a review
+DELETE /api/reviews/:reviewId - delete a review
