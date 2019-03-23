@@ -46,7 +46,6 @@ wifi           | boolean   |
 check_in       | string    | not null
 check_out      | string    | not null
 * host_id references users
-* visitor_id references users
 
 ## photos
 
