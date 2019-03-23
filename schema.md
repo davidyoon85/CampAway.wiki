@@ -45,7 +45,6 @@ terrain        | text      |
 amenities      | text      | 
 photo          | binary    | 
 * host_id references users
-* host_pic_id references users photos
 * visitor_id references users
 
 ## photos
@@ -55,3 +54,4 @@ column name    | data type |	details
 id	       | integer   | not null, primary key
 listing_id     | integer   | not null, indexed, foreign key
 image_url      | string    | not null
+* listing_id references listing
