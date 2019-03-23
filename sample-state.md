@@ -1,7 +1,7 @@
 <pre>
 { 
   entities: {
-    spots: {
+    listing: {
       1: {
         id: 1,
         title: "Cabin in the Woods",
