@@ -22,13 +22,14 @@
 id	        | integer   | not null, primary key
 body	        | string    | not null
 author_id       | integer   | not null, indexed, foreign key
-author_pic_id   | integer   | foreign key
+listing_id      | integer   | not null, indexed, foreign key
 created_at	| datetime  | not null
 updated_at	| datetime  | not null
 * author_id references users
-* author_pic_id references users profile photos
+* listing_id references listing
 
-## spots
+
+## listing
 
 column name    | data type |	details
 ---------------|-----------|--------------------------
@@ -52,4 +53,3 @@ updated_at     | datetime  | not null
 * host_id references users
 * host_pic_id references users photos
 * visitor_id references users
-
