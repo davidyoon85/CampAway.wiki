@@ -35,7 +35,6 @@ address        | string    | not null
 description    | text      | not null
 price          | integer   | not null
 host_id        | integer   | not null, indexed, foreign key
-host_pic_id    | integer   | indexed, foreign key
 visitor_id     | integer   | indexed, foreign key
 essentials     | text      | 
 camp_area      | text      | 
@@ -43,7 +42,6 @@ details        | text      |
 activities     | text      | 
 terrain        | text      | 
 amenities      | text      | 
-photo          | binary    | 
 * host_id references users
 * visitor_id references users
 
