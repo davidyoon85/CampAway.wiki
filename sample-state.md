@@ -37,12 +37,14 @@
       1: {
         id: 1,
         body: "best, camping, ever!",
-        hostID: 1,
+        author_id: 2,
+        listing_id: 1,
       },
       2: {
         id: 2,
         body: "stream was too noisy!",
-        hostID: 2,
+        author_id: 1,
+        listing_id: 2,
       },
     },
     users: {
@@ -50,17 +52,20 @@
         id: 1,
         username: "smokey_bear",
         email_address: smokey_the_bear@bearmail.com,
-        password_digest: "",
-        session_token: """,
       },
       2: {
         id: 2,
         username: "yogi_bear",
         email_address: yogi_the_bear@bearmail.com,
-        password_digest: "",
-        session_token: """,
       }
     }
+    photos: {
+      1: {
+        id: 1,
+        listingId: 1,
+        image_url: './images/tent.jpg'
+      }
+    },
   },
   ui: {
     modal:
