@@ -49,11 +49,10 @@
     }
   },
   ui: {
-    loading: true/false
+    modal:
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    reviewForm: ["Review body cannot be blank"],
+    login: ["Incorrect username/password combination"]
   },
   session: { currentUserId: 1 }
 }
