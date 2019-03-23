@@ -4,28 +4,28 @@ CampAway, a HipCamp clone, is an online marketplace that helps people discover a
 
 ### 1. Hosting on Heroku (03/26/2019)
 
-### 2. User Authentication (03/28/2018, 2 days)
+### 2. User Authentication (03/27/2019, 2 days)
 
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in
 
-### 3. Spots (04/2/2019, 1 day)
+### 3. Spots (03/29/2019, 1 day)
 
 * Users can use Google Map API
 * Spots are displayed with a photo, title, location, overall review score, price and location on map
 
-### 4. Reviews (04/1/2019, 2 days)
+### 4. Reviews (03/31/2019, 2 days)
 
 * Logged in users can find reviews to be 'Helpful'
 * Can also leave a review if you camped at that spot
 
-### 5. Spots search (by location & availability) (04/4/2018, 2 day)
+### 5. Spots search (by location & availability) (04/2/2018, 2 day)
 
 * Users can search for camping spots via location and dates.
 * Can filter locations by group size, pricing, amenities, activities and terrain
 
-### 6. Bookings (03/3/2019, 2 days)
+### 6. Bookings (04/4/2019, 2 days)
 
 * Logged in users can book camping spot
 * Add photo
