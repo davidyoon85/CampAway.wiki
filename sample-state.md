@@ -5,21 +5,33 @@
       1: {
         id: 1,
         title: "Cabin in the Woods",
-        location: "New York",
+        address: "New York",
+        description: "",
+        price: "",
         hostID: 1,
+        visitor_id: "",
+        essentials: "",
+        camp_area: "",
+        details: "",
+        activities: "",
+        terrain: "",
+        amenities: ""
       },
       2: {
         id: 2,
         title: "Rustic Cabin",
-        location: "New Jersey",
+        address: "New Jersey",
+        description: "",
+        price: "",
         hostID: 2,
+        visitor_id: "",
+        essentials: "",
+        camp_area: "",
+        details: "",
+        activities: "",
+        terrain: "",
+        amenities: ""
       },
-      3: {
-        id: 3,
-        title: "Glamping!",
-        location: "Vermont",
-        hostID: 2,
-      }
     },
     reviews: {
       1: {
@@ -37,14 +49,16 @@
       1: {
         id: 1,
         username: "smokey_bear",
-        authorIds: [1, 2],
-        imgUrl: "https://www.smokeybear.com/images/logo-smokey-social.png"
+        email_address: smokey_the_bear@bearmail.com,
+        password_digest: "",
+        session_token: """,
       },
       2: {
         id: 2,
         username: "yogi_bear",
-        authorIds: [3, 4],
-        imgUrl: "https://www.lazyriverny.com//wp-content/uploads/sites/8/2017/05/0-yogi-1.jpg"
+        email_address: yogi_the_bear@bearmail.com,
+        password_digest: "",
+        session_token: """,
       }
     }
   },
