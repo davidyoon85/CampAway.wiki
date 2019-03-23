@@ -21,13 +21,6 @@ GET / StaticPagesController#root
 * GET /api/listings/:id - returns a listing
 * POST /api/listings/:id/bookings - create a booking
 
-* Bookings:
-
-G* ET /api/bookings - returns user's bookings
-* GET /api/bookings/:id - returns a booking
-* DELETE /api/bookings/:id - remove a booking
-* PATCH /api/bookings/:id - update a booking
-
 ### Reviews:
 
 * POST /api/review - creates a review
