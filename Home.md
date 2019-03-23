@@ -6,5 +6,5 @@ Welcome to the CampAway wiki!
 * [Schema](https://github.com/davidyoon85/CampAway/wiki/schema)
 * [Sample State](https://github.com/davidyoon85/CampAway/wiki/sample-state)
 * [Frontend routes](https://github.com/davidyoon85/CampAway/wiki/frontend-routes)
-* Backend routes
+* [Backend routes](https://github.com/davidyoon85/CampAway/wiki/backend-routes)
 * David's Fullstack
