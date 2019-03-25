@@ -24,7 +24,7 @@ listing_id      | integer   | not null, indexed, foreign key
 * listing_id references listing
 
 
-## listing
+## spots
 
 column name    | data type |	details
 ---------------|-----------|--------------------------
@@ -33,6 +33,7 @@ title	       | string    | not null
 address        | string    | not null
 description    | text      | not null
 price          | integer   | not null
+group_size     | integer   | not null
 host_id        | integer   | not null, indexed, foreign key
 campfire       | integer   | indexed, foreign key
 toilet         | boolean   | 
