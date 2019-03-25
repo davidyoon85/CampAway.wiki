@@ -23,6 +23,5 @@ GET / StaticPagesController#root
 ### Reviews:
 
 * POST /api/review - create review
-* GET /api/reviews/:reviewId - show review
 * PATCH /api/reviews/:reviewId - edit review
 * DELETE /api/reviews/:reviewId - delete review
