@@ -8,17 +8,20 @@ CampAway, a HipCamp clone, is an online marketplace that helps people discover a
 
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can't use certain features without logging in
+* Users can't use certain features without logging in (e.g. create booking)
 
 ### 3. Spots (03/29/2019, 2 days)
 
+* User can create spots
+* User can edit/delete own spots
 * Users can use Google Map API
 * Spots are displayed with a photo, title, location, overall review score, price and location on map
 
 ### 4. Reviews (03/31/2019, 2 days)
 
-* Logged in users can find reviews to be 'Helpful'
-* Can also leave a review if you camped at that spot
+* Visitors can recommend a spot
+* Visitor can leave a review
+* Visitor can also leave a photo
 
 ### 5. Spots search (by location & availability) (04/2/2018, 2 day)
 
@@ -28,8 +31,8 @@ CampAway, a HipCamp clone, is an online marketplace that helps people discover a
 ### 6. Bookings (04/4/2019, 2 days)
 
 * Logged in users can book camping spot
-* Add photo
-* Send a message to the host
+* User can view available dates of a spot
+* User can also view location on map
 
 ### 7. Production README (04/5/2018, 0.5 days)
 
