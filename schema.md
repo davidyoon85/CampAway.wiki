@@ -48,6 +48,12 @@ check_in       | string    | not null
 check_out      | string    | not null
 * host_id references users
 
+## booking
+
+column name    | data type |	details
+---------------|-----------|--------------------------
+id	       | integer   | not null, primary key
+
 ## photos
 
 column name    | data type |	details
