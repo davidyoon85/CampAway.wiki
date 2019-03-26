@@ -6,6 +6,9 @@
 |-----------------|-----------|--------------------------
 | id              | integer   | not null, primary key
 | username        | string    | not null
+| first_name      | string    | not null
+| last_name       | string    | not null
+| zip_code        | integer   | not null
 | email_address   | string    | not null, indexed, unique
 | password_digest | string    | not null
 | session_token   | string    | not null, indexed, unique
@@ -35,7 +38,7 @@ description    | text      | not null
 price          | integer   | not null
 group_size     | integer   | not null
 host_id        | integer   | not null, indexed, foreign key
-campfire       | integer   | indexed, foreign key
+campfire       | boolean   | 
 toilet         | boolean   | 
 pets_allow     | boolean   | 
 kitchen        | boolean   | 
