@@ -44,6 +44,7 @@ description    | text      | not null
 price          | integer   | not null
 group_size     | integer   | not null
 host_id        | integer   | not null, indexed, foreign key
+review_ids     | array     | indexed, foreign key
 campfire       | boolean   | default false
 toilet         | boolean   | default false
 pets_allow     | boolean   | default false
@@ -55,6 +56,7 @@ check_out      | string    | not null
 created_at     | datetime  | not null
 updated_at     | datetime  | not null
 * host_id references users
+* review_ids references reviews
 
 ## booking
 
