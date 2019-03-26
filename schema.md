@@ -38,15 +38,15 @@ description    | text      | not null
 price          | integer   | not null
 group_size     | integer   | not null
 host_id        | integer   | not null, indexed, foreign key
-campfire       | boolean   | 
-toilet         | boolean   | 
-pets_allow     | boolean   | 
-kitchen        | boolean   | 
-table          | boolean   | 
-bins           | boolean   | 
-water          | boolean   | 
-shower         | boolean   | 
-wifi           | boolean   | 
+campfire       | boolean   | default false
+toilet         | boolean   | default false
+pets_allow     | boolean   | default false
+kitchen        | boolean   | default false
+table          | boolean   | default false
+bins           | boolean   | default false
+water          | boolean   | default false
+shower         | boolean   | default false
+wifi           | boolean   | default false
 check_in       | string    | not null
 check_out      | string    | not null
 * host_id references users
