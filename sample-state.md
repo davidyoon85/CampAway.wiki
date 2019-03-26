@@ -27,14 +27,14 @@
         body: "best, camping, ever!",
         recommend: 'Recommend',
         author_id: 2,
-        listing_id: 1,
+        spot_id: 1,
       },
       2: {
         id: 2,
         body: "stream was too noisy!",
         recommend: 'Not Recommend',
         author_id: 1,
-        listing_id: 1,
+        spot_id: 1,
       },
     },
     users: {
