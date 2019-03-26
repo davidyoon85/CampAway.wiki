@@ -38,7 +38,8 @@ column name    | data type |	details
 ---------------|-----------|--------------------------
 id	       | integer   | not null, primary key
 title	       | string    | not null
-lat_long       | string    | not null
+lat            | integer   | not null
+long           | integer   | not null
 description    | text      | not null
 price          | integer   | not null
 group_size     | integer   | not null
