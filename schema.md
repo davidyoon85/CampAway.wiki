@@ -46,10 +46,7 @@ host_id        | integer   | not null, indexed, foreign key
 campfire       | boolean   | default false
 toilet         | boolean   | default false
 pets_allow     | boolean   | default false
-kitchen        | boolean   | default false
-table          | boolean   | default false
 bins           | boolean   | default false
-water          | boolean   | default false
 shower         | boolean   | default false
 wifi           | boolean   | default false
 check_in       | string    | not null
