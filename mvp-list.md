@@ -2,7 +2,7 @@
 
 CampAway, a HipCamp clone, is an online marketplace that helps people discover and book unique camping experiences. Hipcamp enables users to search for available campsites based on location and amenities. 
 
-### 1. Hosting on Heroku (03/26/2019)
+### 1. Hosting on Heroku (03/26/2019 .5 day)
 
 ### 2. User Authentication (03/28/2019, 2.5 days)
 
