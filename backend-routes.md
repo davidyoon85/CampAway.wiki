@@ -15,16 +15,22 @@ GET / StaticPagesController#root
 * POST /api/session - login
 * DELETE /api/session - logout
 
-### Listings:
+### Spots:
 
-* GET /api/listings - index listings
-* GET /api/listings/:id - show listing
-* POST /api/listings - create listings
-* PATCH /api/listings/:id - edit listing
-* DELETE /api/listings/:id - delete listings
+* GET /api/spots - index spots
+* GET /api/spots/:id - show spots
+* POST /api/spots - create spots
+* PATCH /api/spots/:id - edit spots
+* DELETE /api/spots/:id - delete spots
+
+### Bookings:
+
+* POST /api/bookings - create spots
+* GET /api/bookings/:id - show spots
+* DELETE /api/bookings/:id - delete spots
 
 ### Reviews:
 
-* POST /api/review - create review
+* POST /api/reviews - create review
 * PATCH /api/reviews/:reviewId - edit review
 * DELETE /api/reviews/:reviewId - delete review
