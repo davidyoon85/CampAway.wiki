@@ -19,6 +19,9 @@ GET / StaticPagesController#root
 
 * GET /api/listings - index listings
 * GET /api/listings/:id - show listing
+* POST /api/listings - create listings
+* PATCH /api/listings/:id - edit listing
+* DELETE /api/listings/:id - delete listings
 
 ### Reviews:
 
