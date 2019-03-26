@@ -7,6 +7,7 @@
         title: "Cabin in the Woods",
         address: "New York",
         description: "Located within 60 minutes of the city!",
+        review_ids: [1,3,4,6],
         price: 100,
         hostID: 1,
         campfire: true,
