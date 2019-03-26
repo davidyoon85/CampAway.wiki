@@ -2,16 +2,18 @@
 
 ## users
 
-| column name     | data type | details
-|-----------------|-----------|--------------------------
-| id              | integer   | not null, primary key
-| username        | string    | not null
-| first_name      | string    | not null
-| last_name       | string    | not null
-| zip_code        | integer   | not null
-| email_address   | string    | not null, indexed, unique
-| password_digest | string    | not null
-| session_token   | string    | not null, indexed, unique
+column name     | data type | details
+----------------|-----------|--------------------------
+id              | integer   | not null, primary key
+username        | string    | not null
+first_name      | string    | not null
+last_name       | string    | not null
+zip_code        | integer   | not null
+email_address   | string    | not null, indexed, unique
+password_digest | string    | not null
+session_token   | string    | not null, indexed, unique
+created_at      | datetime  | not null
+updated_at      | datetime  | not null
 * index on email_address, unique: true
 * index on session_token, unique: true
 
@@ -23,6 +25,8 @@ id	        | integer   | not null, primary key
 body	        | string    | not null
 author_id       | integer   | not null, indexed, foreign key
 listing_id      | integer   | not null, indexed, foreign key
+created_at      | datetime  | not null
+updated_at      | datetime  | not null
 * author_id references users
 * listing_id references listing
 
@@ -49,6 +53,8 @@ shower         | boolean   | default false
 wifi           | boolean   | default false
 check_in       | string    | not null
 check_out      | string    | not null
+created_at     | datetime  | not null
+updated_at     | datetime  | not null
 * host_id references users
 
 ## booking
@@ -56,12 +62,5 @@ check_out      | string    | not null
 column name    | data type |	details
 ---------------|-----------|--------------------------
 id	       | integer   | not null, primary key
-
-## photos
-
-column name    | data type |	details
----------------|-----------|--------------------------
-id	       | integer   | not null, primary key
-listing_id     | integer   | not null, indexed, foreign key
-image_url      | string    | not null
-* listing_id references listing
+created_at     | datetime  | not null
+updated_at     | datetime  | not null
