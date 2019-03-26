@@ -1,6 +1,6 @@
 # MVP List
 
-CampAway, a HipCamp clone, is an online marketplace that helps people discover and book unique camping experiences. Hipcamp enables users to search for available campsites based on location, natural landscape, activities offered, and amenities. Users can also filter by tent or RV camping, and lodging type. 
+CampAway, a HipCamp clone, is an online marketplace that helps people discover and book unique camping experiences. Hipcamp enables users to search for available campsites based on location and amenities. 
 
 ### 1. Hosting on Heroku (03/26/2019)
 
