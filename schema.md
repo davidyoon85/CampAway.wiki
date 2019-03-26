@@ -23,6 +23,7 @@ updated_at      | datetime  | not null
 ----------------|-----------|--------------------------
 id	        | integer   | not null, primary key
 body	        | string    | not null
+recommend       | string    | 
 author_id       | integer   | not null, indexed, foreign key
 listing_id      | integer   | not null, indexed, foreign key
 created_at      | datetime  | not null
