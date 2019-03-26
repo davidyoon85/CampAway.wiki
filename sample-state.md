@@ -1,7 +1,7 @@
 <pre>
 { 
   entities: {
-    listing: {
+    spots: {
       1: {
         id: 1,
         title: "Cabin in the Woods",
@@ -48,11 +48,16 @@
         email_address: yogi_the_bear@bearmail.com,
       }
     }
-    photos: {
+    booking: {
       1: {
         id: 1,
-        listingId: 1,
-        image_url: './images/tent.jpg'
+        spot_id: 1,
+        guest_id: 2,
+        host_id: 1,
+        dates: 1,
+        num_guests: 2,
+        booked_price: 75,
+        status: 'PENDING',
       }
     },
   },
