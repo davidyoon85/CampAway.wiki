@@ -44,11 +44,25 @@
         id: 1,
         username: "smokey_bear",
         email_address: smokey_the_bear@bearmail.com,
+        hosted_spot_id: [1],
+        approved_visitor_id: [2],
+        visited_spot_id: [2],
+        approved_booking: [],
+        denied_booking: [],
+        pending_booking: [],
+        review_id: [1],
       },
       2: {
         id: 2,
         username: "yogi_bear",
         email_address: yogi_the_bear@bearmail.com,
+        hosted_spot_id: [2],
+        approved_visitor_id: [1],
+        visited_spot_id: [1],
+        approved_booking: [],
+        denied_booking: [],
+        pending_booking: [],
+        review_id: [2],
       }
     }
     booking: {
