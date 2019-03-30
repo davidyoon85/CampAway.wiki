@@ -10,6 +10,7 @@
         description: "Located within 60 minutes of the city!",
         review_ids: [1,3,4,6],
         price: 100,
+        group_size: 4,
         hostID: 1,
         campfire: true,
         toilet: true,
@@ -40,7 +41,6 @@
     users: {
       1: {
         id: 1,
-        username: "smokey_bear",
         email_address: smokey_the_bear@bearmail.com,
         hosted_spot_id: [1],
         approved_visitor_id: [2],
@@ -52,7 +52,6 @@
       },
       2: {
         id: 2,
-        username: "yogi_bear",
         email_address: yogi_the_bear@bearmail.com,
         hosted_spot_id: [2],
         approved_visitor_id: [1],
