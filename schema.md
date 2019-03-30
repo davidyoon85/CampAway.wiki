@@ -5,7 +5,6 @@
 column name     | data type | details
 ----------------|-----------|--------------------------
 id              | integer   | not null, primary key
-username        | string    | not null, indexed, unique
 first_name      | string    | not null
 last_name       | string    | not null
 zip_code        | integer   | not null
