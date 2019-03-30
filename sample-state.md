@@ -7,7 +7,7 @@
         title: "Cabin in the Woods",
         lat: 40.730610,
         long: -73.935242,
-        description: "Located within 60 minutes of the city!",
+        body: "Located within 60 minutes of the city!",
         review_ids: [1,3,4,6],
         price: 100,
         group_size: 4,
