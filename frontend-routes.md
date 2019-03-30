@@ -16,7 +16,7 @@ The following routes, defined in App, will render components between NavBar and 
   * SessionForm
 * /signup
   * SessionForm
-* /listings
-  * ListingIndex
-* /listings/:listingId
-  * ListingShow
+* /spots
+  * SpotIndex
+* /spots/:spotId
+  * SpotShow
