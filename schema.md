@@ -39,7 +39,7 @@ id	       | integer   | not null, primary key
 title	       | string    | not null
 lat            | float     | not null
 long           | float     | not null
-description    | text      | not null
+body           | text      | not null
 price          | integer   | not null
 group_size     | integer   | not null
 host_id        | integer   | not null, indexed, foreign key
