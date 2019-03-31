@@ -43,7 +43,7 @@ body           | text      | not null
 price          | integer   | not null
 group_size     | integer   | not null
 host_id        | integer   | not null, indexed, foreign key
-review_ids     | array     | indexed, foreign key
+review_id      | array     | indexed, foreign key
 campfire       | boolean   | default false
 pets_allow     | boolean   | default false
 check_in       | string    | not null
