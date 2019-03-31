@@ -8,7 +8,7 @@
         lat: 40.730610,
         long: -73.935242,
         body: "Located within 60 minutes of the city!",
-        review_ids: [1,3,4,6],
+        review_id: [1,3,4,6],
         price: 100,
         group_size: 4,
         hostID: 1,
