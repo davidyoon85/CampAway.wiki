@@ -45,11 +45,7 @@ group_size     | integer   | not null
 host_id        | integer   | not null, indexed, foreign key
 review_ids     | array     | indexed, foreign key
 campfire       | boolean   | default false
-toilet         | boolean   | default false
 pets_allow     | boolean   | default false
-bins           | boolean   | default false
-shower         | boolean   | default false
-wifi           | boolean   | default false
 check_in       | string    | not null
 check_out      | string    | not null
 created_at     | datetime  | not null
