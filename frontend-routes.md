@@ -20,3 +20,5 @@ The following routes, defined in App, will render components between NavBar and 
   * SpotIndex
 * /spots/:spotId
   * SpotShow
+* /bookings
+  * BookingForm
