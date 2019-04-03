@@ -58,9 +58,10 @@ updated_at     | datetime  | not null
 column name    | data type |	details
 ---------------|-----------|--------------------------
 id	       | integer   | not null, primary key
-spot_id        | integer   | not null
-guest_id       | integer   | not null
-dates          | datetime  | not null
+spot_id        | integer   | not null, foreign key
+guest_id       | integer   | not null, foreign key
+checkin        | date      | not null
+checkout       | date      | not null
 num_guests     | integer   | not null
 booked_price   | integer   | not null
 status         | string    | not null
