@@ -25,13 +25,11 @@ CampAway, a HipCamp clone, is an online marketplace that helps people discover a
 ### 5. Spots search (by location & availability) (04/3/2018, 2 days)
 
 * Users can search for camping spots via location
-* Can filter locations by group size, pricing, amenities, activities and terrain
+* Can filter locations by group size, pricing, amenities, and activities
 
 ### 6. Reviews (04/4/2019, 1 day)
 
-* Visitors can recommend a spot
 * Visitor can leave a review
-* Visitor can also leave a photo
 
 ### 7. Production README (04/5/2018, 0.5 days)
 
