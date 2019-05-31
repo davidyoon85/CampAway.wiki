@@ -25,12 +25,12 @@ GET / StaticPagesController#root
 
 ### Bookings:
 
-* POST /api/bookings - create spots
+* POST /api/spots/:spot_id/bookings - create spots
 * GET /api/bookings/:id - show spots
 * DELETE /api/bookings/:id - delete spots
 
 ### Reviews:
 
-* POST /api/reviews - create review
-* PATCH /api/reviews/:reviewId - edit review
-* DELETE /api/reviews/:reviewId - delete review
+* POST /api/spots/:spot_id/reviews - create review
+* PATCH /api/spots/:spot_id/reviews/:id - edit review
+* DELETE /api/reviews/:id - delete review
